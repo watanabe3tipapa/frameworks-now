@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:15:42.442Z",
+  "updatedAt": "2026-12-19T22:40:53.961Z",
   "count": 94,
   "frameworks": [
     {
@@ -12,14 +12,14 @@
       "homepage": "https://dot.net/maui",
       "version": "11.0.20",
       "releaseDate": "2026-12-07",
-      "stars": 23328,
-      "forks": 2018,
-      "openIssues": 1196,
+      "stars": 23329,
+      "forks": 2020,
+      "openIssues": 1147,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.096Z"
+      "updatedAt": "2026-12-19T22:40:53.620Z"
     },
     {
       "id": "actix",
@@ -35,14 +35,14 @@
       },
       "version": "4.24.2",
       "releaseDate": "2026-12-18",
-      "stars": 25043,
+      "stars": 25041,
       "forks": 1941,
-      "openIssues": 143,
+      "openIssues": 141,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 14943193,
-      "totalDownloads": 96865703,
-      "updatedAt": "2026-12-18T23:15:39.779Z"
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 14989001,
+      "totalDownloads": 97012470,
+      "updatedAt": "2026-12-19T22:40:51.691Z"
     },
     {
       "id": "adonisjs",
@@ -58,14 +58,14 @@
       },
       "version": "7.7.2",
       "releaseDate": "2026-11-30",
-      "stars": 19204,
+      "stars": 19207,
       "forks": 677,
       "openIssues": 12,
       "license": "MIT",
       "lastCommit": "2026-12-14",
-      "weeklyDownloads": 378043,
+      "weeklyDownloads": 357591,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.488Z"
+      "updatedAt": "2026-12-19T22:40:48.004Z"
     },
     {
       "id": "aiohttp",
@@ -81,14 +81,14 @@
       },
       "version": "3.14.5",
       "releaseDate": "2026-10-11",
-      "stars": 16637,
-      "forks": 2632,
-      "openIssues": 423,
+      "stars": 16638,
+      "forks": 2636,
+      "openIssues": 425,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 143716617,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 144232604,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.512Z"
+      "updatedAt": "2026-12-19T22:40:48.782Z"
     },
     {
       "id": "alpinejs",
@@ -104,14 +104,14 @@
       },
       "version": "3.17.6",
       "releaseDate": "2026-12-01",
-      "stars": 32068,
+      "stars": 32067,
       "forks": 1486,
-      "openIssues": 59,
+      "openIssues": 60,
       "license": "MIT",
       "lastCommit": "2026-12-17",
-      "weeklyDownloads": 1226390,
+      "weeklyDownloads": 1206004,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.688Z"
+      "updatedAt": "2026-12-19T22:40:46.613Z"
     },
     {
       "id": "angular",
@@ -127,14 +127,14 @@
       },
       "version": "22.3.4",
       "releaseDate": "2026-12-17",
-      "stars": 101609,
-      "forks": 27485,
-      "openIssues": 754,
+      "stars": 101615,
+      "forks": 27487,
+      "openIssues": 765,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 9419462,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 9359865,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.377Z"
+      "updatedAt": "2026-12-19T22:40:46.317Z"
     },
     {
       "id": "aspnet",
@@ -146,14 +146,14 @@
       "homepage": "https://asp.net",
       "version": "11.0.1",
       "releaseDate": "2026-10-13",
-      "stars": 38585,
-      "forks": 10902,
-      "openIssues": 4679,
+      "stars": 38582,
+      "forks": 10901,
+      "openIssues": 4690,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.537Z"
+      "updatedAt": "2026-12-19T22:40:48.088Z"
     },
     {
       "id": "astro",
@@ -169,14 +169,14 @@
       },
       "version": "7.5.2",
       "releaseDate": "2026-12-15",
-      "stars": 64691,
-      "forks": 3999,
+      "stars": 64724,
+      "forks": 4004,
       "openIssues": 116,
       "license": "NOASSERTION",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 14205881,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 14257748,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.323Z"
+      "updatedAt": "2026-12-19T22:40:47.178Z"
     },
     {
       "id": "avalonia",
@@ -188,14 +188,14 @@
       "homepage": "https://avaloniaui.net",
       "version": "12.2.2",
       "releaseDate": "2026-12-15",
-      "stars": 31960,
+      "stars": 31963,
       "forks": 2943,
-      "openIssues": 2024,
+      "openIssues": 2028,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.150Z"
+      "updatedAt": "2026-12-19T22:40:53.495Z"
     },
     {
       "id": "axum",
@@ -211,14 +211,14 @@
       },
       "version": "0.8.9",
       "releaseDate": "2026-04-14",
-      "stars": 28265,
-      "forks": 1602,
-      "openIssues": 110,
+      "stars": 28280,
+      "forks": 1604,
+      "openIssues": 111,
       "license": "MIT",
       "lastCommit": "2026-12-17",
-      "weeklyDownloads": 212265008,
-      "totalDownloads": 688968925,
-      "updatedAt": "2026-12-18T23:15:39.813Z"
+      "weeklyDownloads": 213877552,
+      "totalDownloads": 691558599,
+      "updatedAt": "2026-12-19T22:40:51.684Z"
     },
     {
       "id": "beego",
@@ -230,14 +230,14 @@
       "homepage": "https://beego.vip",
       "version": "2.3.10",
       "releaseDate": "2026-04-03",
-      "stars": 32485,
+      "stars": 32483,
       "forks": 5556,
       "openIssues": 20,
       "license": "NOASSERTION",
       "lastCommit": "2026-12-14",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.488Z"
+      "updatedAt": "2026-12-19T22:40:51.466Z"
     },
     {
       "id": "bootstrap",
@@ -253,14 +253,14 @@
       },
       "version": "5.3.9",
       "releaseDate": "2026-11-11",
-      "stars": 175221,
+      "stars": 175215,
       "forks": 78689,
-      "openIssues": 330,
+      "openIssues": 331,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 8754660,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 8754768,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.098Z"
+      "updatedAt": "2026-12-19T22:40:53.490Z"
     },
     {
       "id": "bottle",
@@ -276,14 +276,14 @@
       },
       "version": "0.13.5",
       "releaseDate": "2026-11-28",
-      "stars": 8801,
+      "stars": 8802,
       "forks": 1517,
       "openIssues": 297,
       "license": "MIT",
       "lastCommit": "2026-11-28",
-      "weeklyDownloads": 2235299,
+      "weeklyDownloads": 2233647,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.221Z"
+      "updatedAt": "2026-12-19T22:40:48.694Z"
     },
     {
       "id": "buffalo",
@@ -302,7 +302,7 @@
       "lastCommit": "2026-03-21",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.828Z"
+      "updatedAt": "2026-12-19T22:40:51.683Z"
     },
     {
       "id": "bulma",
@@ -323,9 +323,9 @@
       "openIssues": 528,
       "license": "MIT",
       "lastCommit": "2026-11-24",
-      "weeklyDownloads": 390662,
+      "weeklyDownloads": 368100,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.219Z"
+      "updatedAt": "2026-12-19T22:40:53.525Z"
     },
     {
       "id": "cakephp",
@@ -342,13 +342,13 @@
       "version": "4.6.7",
       "releaseDate": "2026-11-22",
       "stars": 8799,
-      "forks": 3353,
-      "openIssues": 44,
+      "forks": 3354,
+      "openIssues": 48,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:36.414Z"
+      "updatedAt": "2026-12-19T22:40:49.214Z"
     },
     {
       "id": "chakra",
@@ -365,13 +365,13 @@
       "version": "3.38.0",
       "releaseDate": "2026-11-03",
       "stars": 40809,
-      "forks": 3657,
-      "openIssues": 11,
+      "forks": 3658,
+      "openIssues": 13,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 2588306,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 2617825,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.401Z"
+      "updatedAt": "2026-12-19T22:40:53.961Z"
     },
     {
       "id": "chi",
@@ -383,14 +383,14 @@
       "homepage": "https://go-chi.io",
       "version": "5.5.0",
       "releaseDate": "2026-10-14",
-      "stars": 23296,
-      "forks": 1387,
-      "openIssues": 170,
+      "stars": 23308,
+      "forks": 1389,
+      "openIssues": 172,
       "license": "MIT",
       "lastCommit": "2026-12-07",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.186Z"
+      "updatedAt": "2026-12-19T22:40:51.369Z"
     },
     {
       "id": "codeigniter",
@@ -407,13 +407,13 @@
       "version": "4.7.7",
       "releaseDate": "2026-12-06",
       "stars": 6041,
-      "forks": 2017,
-      "openIssues": 41,
+      "forks": 2019,
+      "openIssues": 45,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:36.667Z"
+      "updatedAt": "2026-12-19T22:40:49.027Z"
     },
     {
       "id": "dioxus",
@@ -429,14 +429,14 @@
       },
       "version": "0.8.0-alpha.4",
       "releaseDate": "2026-11-27",
-      "stars": 40193,
-      "forks": 2033,
-      "openIssues": 1022,
+      "stars": 40204,
+      "forks": 2034,
+      "openIssues": 1021,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 1778722,
-      "totalDownloads": 4500996,
-      "updatedAt": "2026-12-18T23:15:33.221Z"
+      "weeklyDownloads": 1791818,
+      "totalDownloads": 4523910,
+      "updatedAt": "2026-12-19T22:40:47.102Z"
     },
     {
       "id": "django",
@@ -452,14 +452,14 @@
       },
       "version": "6.1.4",
       "releaseDate": "2026-12-02",
-      "stars": 90218,
-      "forks": 34493,
-      "openIssues": 561,
+      "stars": 90240,
+      "forks": 34496,
+      "openIssues": 569,
       "license": "BSD-3-Clause",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 13439197,
+      "weeklyDownloads": 13424503,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.453Z"
+      "updatedAt": "2026-12-19T22:40:47.780Z"
     },
     {
       "id": "docusaurus",
@@ -475,14 +475,14 @@
       },
       "version": "3.10.2",
       "releaseDate": "2026-07-10",
-      "stars": 66945,
+      "stars": 66958,
       "forks": 10169,
       "openIssues": 489,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 2221285,
+      "weeklyDownloads": 2247008,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.741Z"
+      "updatedAt": "2026-12-19T22:40:52.357Z"
     },
     {
       "id": "dropwizard",
@@ -501,7 +501,7 @@
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:38.939Z"
+      "updatedAt": "2026-12-19T22:40:50.463Z"
     },
     {
       "id": "echo",
@@ -513,14 +513,14 @@
       "homepage": "https://echo.labstack.com",
       "version": "5.5.0",
       "releaseDate": "2026-12-12",
-      "stars": 32925,
-      "forks": 2541,
-      "openIssues": 60,
+      "stars": 32926,
+      "forks": 2543,
+      "openIssues": 61,
       "license": "MIT",
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.461Z"
+      "updatedAt": "2026-12-19T22:40:51.371Z"
     },
     {
       "id": "electron",
@@ -536,14 +536,14 @@
       },
       "version": "45.8.2",
       "releaseDate": "2026-12-18",
-      "stars": 124408,
-      "forks": 17986,
-      "openIssues": 823,
+      "stars": 124418,
+      "forks": 17992,
+      "openIssues": 824,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 15126189,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 15050034,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.078Z"
+      "updatedAt": "2026-12-19T22:40:53.220Z"
     },
     {
       "id": "eleventy",
@@ -559,14 +559,14 @@
       },
       "version": "3.1.8",
       "releaseDate": "2026-11-03",
-      "stars": 20090,
-      "forks": 591,
+      "stars": 20094,
+      "forks": 592,
       "openIssues": 16,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 372884,
+      "weeklyDownloads": 379673,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.616Z"
+      "updatedAt": "2026-12-19T22:40:52.389Z"
     },
     {
       "id": "ember",
@@ -584,12 +584,12 @@
       "releaseDate": "2026-12-10",
       "stars": 22577,
       "forks": 4165,
-      "openIssues": 296,
+      "openIssues": 297,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 423398,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 424866,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.684Z"
+      "updatedAt": "2026-12-19T22:40:46.668Z"
     },
     {
       "id": "expo",
@@ -605,14 +605,14 @@
       },
       "version": "58.1.4",
       "releaseDate": "2026-12-16",
-      "stars": 54158,
-      "forks": 15644,
-      "openIssues": 1000,
+      "stars": 54173,
+      "forks": 15657,
+      "openIssues": 1014,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 18821074,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 18739856,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.550Z"
+      "updatedAt": "2026-12-19T22:40:52.837Z"
     },
     {
       "id": "express",
@@ -628,14 +628,14 @@
       },
       "version": "5.3.0",
       "releaseDate": "2026-10-09",
-      "stars": 69772,
-      "forks": 25785,
-      "openIssues": 271,
+      "stars": 69787,
+      "forks": 25789,
+      "openIssues": 270,
       "license": "MIT",
       "lastCommit": "2026-12-01",
-      "weeklyDownloads": 227725750,
+      "weeklyDownloads": 226618445,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.630Z"
+      "updatedAt": "2026-12-19T22:40:48.087Z"
     },
     {
       "id": "falcon",
@@ -652,13 +652,13 @@
       "version": "4.4.0",
       "releaseDate": "2026-09-30",
       "stars": 9823,
-      "forks": 1063,
-      "openIssues": 164,
+      "forks": 1064,
+      "openIssues": 165,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-11",
-      "weeklyDownloads": 425005,
+      "weeklyDownloads": 432512,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.281Z"
+      "updatedAt": "2026-12-19T22:40:48.674Z"
     },
     {
       "id": "fastapi",
@@ -674,14 +674,14 @@
       },
       "version": "0.168.3",
       "releaseDate": "2026-12-17",
-      "stars": 105549,
-      "forks": 10402,
-      "openIssues": 43,
+      "stars": 105562,
+      "forks": 10408,
+      "openIssues": 41,
       "license": "MIT",
-      "lastCommit": "2026-12-17",
-      "weeklyDownloads": 139352559,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 139761873,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.119Z"
+      "updatedAt": "2026-12-19T22:40:48.484Z"
     },
     {
       "id": "fastify",
@@ -697,14 +697,14 @@
       },
       "version": "5.12.10",
       "releaseDate": "2026-12-15",
-      "stars": 37529,
-      "forks": 3154,
-      "openIssues": 246,
+      "stars": 37527,
+      "forks": 3156,
+      "openIssues": 257,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 25938432,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 25910356,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.801Z"
+      "updatedAt": "2026-12-19T22:40:48.279Z"
     },
     {
       "id": "fiber",
@@ -716,14 +716,14 @@
       "homepage": "https://gofiber.io",
       "version": "3.8.0",
       "releaseDate": "2026-12-14",
-      "stars": 41094,
-      "forks": 2257,
-      "openIssues": 17,
+      "stars": 41110,
+      "forks": 2260,
+      "openIssues": 24,
       "license": "MIT",
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.470Z"
+      "updatedAt": "2026-12-19T22:40:51.375Z"
     },
     {
       "id": "flask",
@@ -739,14 +739,14 @@
       },
       "version": "3.1.3",
       "releaseDate": "2026-02-19",
-      "stars": 73645,
-      "forks": 17365,
+      "stars": 73661,
+      "forks": 17367,
       "openIssues": 4,
       "license": "BSD-3-Clause",
       "lastCommit": "2026-10-30",
-      "weeklyDownloads": 36367875,
+      "weeklyDownloads": 36166476,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.969Z"
+      "updatedAt": "2026-12-19T22:40:48.381Z"
     },
     {
       "id": "flutter",
@@ -758,14 +758,14 @@
       "homepage": "https://flutter.dev",
       "version": "3.50.3",
       "releaseDate": "2024-01-11",
-      "stars": 181712,
-      "forks": 31519,
-      "openIssues": 13729,
+      "stars": 181729,
+      "forks": 31524,
+      "openIssues": 13739,
       "license": "BSD-3-Clause",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.795Z"
+      "updatedAt": "2026-12-19T22:40:52.560Z"
     },
     {
       "id": "gatsby",
@@ -783,12 +783,12 @@
       "releaseDate": "2026-02-10",
       "stars": 55902,
       "forks": 10044,
-      "openIssues": 465,
+      "openIssues": 466,
       "license": "MIT",
-      "lastCommit": "2026-12-17",
-      "weeklyDownloads": 426358,
+      "lastCommit": "2026-12-18",
+      "weeklyDownloads": 428939,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.935Z"
+      "updatedAt": "2026-12-19T22:40:47.402Z"
     },
     {
       "id": "gin",
@@ -800,14 +800,14 @@
       "homepage": "https://gin-gonic.com/",
       "version": "1.12.0",
       "releaseDate": "2026-02-28",
-      "stars": 89732,
-      "forks": 8857,
-      "openIssues": 854,
+      "stars": 89750,
+      "forks": 8861,
+      "openIssues": 855,
       "license": "MIT",
-      "lastCommit": "2026-12-14",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:38.197Z"
+      "updatedAt": "2026-12-19T22:40:50.799Z"
     },
     {
       "id": "gorilla",
@@ -819,14 +819,14 @@
       "homepage": "https://gorilla.github.io",
       "version": "1.8.1",
       "releaseDate": "2023-11-05",
-      "stars": 21822,
+      "stars": 21821,
       "forks": 1893,
       "openIssues": 48,
       "license": "BSD-3-Clause",
       "lastCommit": "2024-08-15",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.463Z"
+      "updatedAt": "2026-12-19T22:40:51.184Z"
     },
     {
       "id": "hanami",
@@ -846,10 +846,10 @@
       "forks": 553,
       "openIssues": 30,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.640Z"
+      "updatedAt": "2026-12-19T22:40:48.985Z"
     },
     {
       "id": "hono",
@@ -865,14 +865,14 @@
       },
       "version": "5.0.3",
       "releaseDate": "2026-12-14",
-      "stars": 33445,
-      "forks": 1618,
-      "openIssues": 413,
+      "stars": 33466,
+      "forks": 1625,
+      "openIssues": 407,
       "license": "MIT",
-      "lastCommit": "2026-12-16",
-      "weeklyDownloads": 128548072,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 128186083,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.840Z"
+      "updatedAt": "2026-12-19T22:40:48.232Z"
     },
     {
       "id": "hugo",
@@ -884,14 +884,14 @@
       "homepage": "https://gohugo.io",
       "version": "0.172.4",
       "releaseDate": "2026-12-18",
-      "stars": 90766,
-      "forks": 8533,
-      "openIssues": 240,
+      "stars": 90779,
+      "forks": 8534,
+      "openIssues": 234,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.772Z"
+      "updatedAt": "2026-12-19T22:40:52.516Z"
     },
     {
       "id": "ionic",
@@ -907,14 +907,14 @@
       },
       "version": "9.1.1",
       "releaseDate": "2026-12-16",
-      "stars": 52823,
+      "stars": 52827,
       "forks": 13293,
       "openIssues": 441,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 237241,
+      "weeklyDownloads": 235167,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.916Z"
+      "updatedAt": "2026-12-19T22:40:53.300Z"
     },
     {
       "id": "jekyll",
@@ -926,14 +926,14 @@
       "homepage": "https://jekyllrb.com",
       "version": "4.4.1",
       "releaseDate": "2025-01-29",
-      "stars": 51839,
-      "forks": 10311,
-      "openIssues": 312,
+      "stars": 51843,
+      "forks": 10310,
+      "openIssues": 313,
       "license": "MIT",
       "lastCommit": "2026-10-13",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.756Z"
+      "updatedAt": "2026-12-19T22:40:52.380Z"
     },
     {
       "id": "koa",
@@ -949,14 +949,14 @@
       },
       "version": "3.3.1",
       "releaseDate": "2026-12-17",
-      "stars": 35669,
+      "stars": 35671,
       "forks": 3350,
-      "openIssues": 37,
+      "openIssues": 36,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 11089454,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 11100784,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.861Z"
+      "updatedAt": "2026-12-19T22:40:48.247Z"
     },
     {
       "id": "laravel",
@@ -974,12 +974,12 @@
       "releaseDate": "2026-07-27",
       "stars": 35426,
       "forks": 12203,
-      "openIssues": 101,
+      "openIssues": 127,
       "license": "MIT",
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.182Z"
+      "updatedAt": "2026-12-19T22:40:47.760Z"
     },
     {
       "id": "leptos",
@@ -995,14 +995,14 @@
       },
       "version": "0.9.0-rc2",
       "releaseDate": "2026-12-04",
-      "stars": 21643,
-      "forks": 935,
-      "openIssues": 116,
+      "stars": 21647,
+      "forks": 937,
+      "openIssues": 118,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 2529035,
-      "totalDownloads": 7287737,
-      "updatedAt": "2026-12-18T23:15:32.740Z"
+      "weeklyDownloads": 2547086,
+      "totalDownloads": 7318821,
+      "updatedAt": "2026-12-19T22:40:46.629Z"
     },
     {
       "id": "lit",
@@ -1018,14 +1018,14 @@
       },
       "version": "3.3.3",
       "releaseDate": "2026-05-14",
-      "stars": 21937,
+      "stars": 21936,
       "forks": 1202,
-      "openIssues": 764,
+      "openIssues": 771,
       "license": "BSD-3-Clause",
       "lastCommit": "2026-12-17",
-      "weeklyDownloads": 12113494,
+      "weeklyDownloads": 11950614,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.745Z"
+      "updatedAt": "2026-12-19T22:40:46.639Z"
     },
     {
       "id": "litestar",
@@ -1041,14 +1041,14 @@
       },
       "version": "2.25.0",
       "releaseDate": "2026-10-18",
-      "stars": 8618,
+      "stars": 8624,
       "forks": 728,
       "openIssues": 249,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 497416,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 500022,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.535Z"
+      "updatedAt": "2026-12-19T22:40:48.874Z"
     },
     {
       "id": "mantine",
@@ -1064,14 +1064,14 @@
       },
       "version": "9.9.1",
       "releaseDate": "2026-12-10",
-      "stars": 32126,
-      "forks": 2481,
-      "openIssues": 118,
+      "stars": 32127,
+      "forks": 2482,
+      "openIssues": 121,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 4587933,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 4566845,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.442Z"
+      "updatedAt": "2026-12-19T22:40:53.754Z"
     },
     {
       "id": "mui",
@@ -1087,14 +1087,14 @@
       },
       "version": "9.6.0",
       "releaseDate": "2026-11-23",
-      "stars": 99506,
-      "forks": 32435,
-      "openIssues": 1521,
+      "stars": 99514,
+      "forks": 32441,
+      "openIssues": 1526,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 16017200,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 15964375,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.292Z"
+      "updatedAt": "2026-12-19T22:40:53.599Z"
     },
     {
       "id": "meteor",
@@ -1110,14 +1110,14 @@
       },
       "version": "3.6.4",
       "releaseDate": "2026-12-18",
-      "stars": 44777,
+      "stars": 44778,
       "forks": 5287,
       "openIssues": 448,
       "license": "NOASSERTION",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 5699,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 5451,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.513Z"
+      "updatedAt": "2026-12-19T22:40:47.990Z"
     },
     {
       "id": "micronaut",
@@ -1130,13 +1130,13 @@
       "version": "5.3.2",
       "releaseDate": "2026-12-14",
       "stars": 6439,
-      "forks": 1254,
-      "openIssues": 692,
+      "forks": 1256,
+      "openIssues": 693,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:37.703Z"
+      "updatedAt": "2026-12-19T22:40:50.292Z"
     },
     {
       "id": "nativescript",
@@ -1152,14 +1152,14 @@
       },
       "version": "9.1.2",
       "releaseDate": "2026-10-01",
-      "stars": 25722,
+      "stars": 25719,
       "forks": 1745,
-      "openIssues": 327,
+      "openIssues": 328,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 24785,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 24405,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.322Z"
+      "updatedAt": "2026-12-19T22:40:53.004Z"
     },
     {
       "id": "nestjs",
@@ -1175,14 +1175,14 @@
       },
       "version": "12.7.3",
       "releaseDate": "2026-12-18",
-      "stars": 77276,
-      "forks": 8596,
-      "openIssues": 52,
+      "stars": 77292,
+      "forks": 8599,
+      "openIssues": 58,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 26923943,
+      "weeklyDownloads": 26834240,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.880Z"
+      "updatedAt": "2026-12-19T22:40:48.244Z"
     },
     {
       "id": "nextjs",
@@ -1198,14 +1198,14 @@
       },
       "version": "16.5.3",
       "releaseDate": "2026-12-17",
-      "stars": 144093,
-      "forks": 32190,
-      "openIssues": 4278,
+      "stars": 144069,
+      "forks": 32192,
+      "openIssues": 4281,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 96620915,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 96225500,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.220Z"
+      "updatedAt": "2026-12-19T22:40:47.101Z"
     },
     {
       "id": "nuxt",
@@ -1221,14 +1221,14 @@
       },
       "version": "4.7.1",
       "releaseDate": "2026-11-30",
-      "stars": 61137,
-      "forks": 5859,
-      "openIssues": 512,
+      "stars": 61141,
+      "forks": 5856,
+      "openIssues": 507,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 3893216,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 3901252,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.222Z"
+      "updatedAt": "2026-12-19T22:40:47.102Z"
     },
     {
       "id": "phalcon",
@@ -1244,14 +1244,14 @@
       },
       "version": "5.24.2",
       "releaseDate": "2026-12-04",
-      "stars": 10819,
+      "stars": 10820,
       "forks": 1920,
-      "openIssues": 50,
+      "openIssues": 49,
       "license": "BSD-3-Clause",
-      "lastCommit": "2026-12-15",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:37.412Z"
+      "updatedAt": "2026-12-19T22:40:49.749Z"
     },
     {
       "id": "play",
@@ -1265,12 +1265,12 @@
       "releaseDate": "2026-09-30",
       "stars": 12628,
       "forks": 4010,
-      "openIssues": 482,
+      "openIssues": 486,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:38.454Z"
+      "updatedAt": "2026-12-19T22:40:50.627Z"
     },
     {
       "id": "poem",
@@ -1286,14 +1286,14 @@
       },
       "version": "3.1.12",
       "releaseDate": "2025-07-28",
-      "stars": 4471,
+      "stars": 4472,
       "forks": 369,
       "openIssues": 205,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 993540,
-      "totalDownloads": 6739468,
-      "updatedAt": "2026-12-18T23:15:39.859Z"
+      "weeklyDownloads": 997071,
+      "totalDownloads": 6747493,
+      "updatedAt": "2026-12-19T22:40:51.709Z"
     },
     {
       "id": "preact",
@@ -1309,14 +1309,14 @@
       },
       "version": "11.3.0",
       "releaseDate": "2026-12-05",
-      "stars": 39057,
+      "stars": 39056,
       "forks": 2184,
-      "openIssues": 49,
+      "openIssues": 50,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 65172221,
+      "weeklyDownloads": 64984601,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.721Z"
+      "updatedAt": "2026-12-19T22:40:46.612Z"
     },
     {
       "id": "pyramid",
@@ -1337,9 +1337,9 @@
       "openIssues": 67,
       "license": "NOASSERTION",
       "lastCommit": "2026-12-14",
-      "weeklyDownloads": 382006,
+      "weeklyDownloads": 387477,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.173Z"
+      "updatedAt": "2026-12-19T22:40:48.537Z"
     },
     {
       "id": "quarkus",
@@ -1351,14 +1351,14 @@
       "homepage": "https://quarkus.io",
       "version": "4.0.2",
       "releaseDate": "2026-12-09",
-      "stars": 16040,
+      "stars": 16042,
       "forks": 3437,
-      "openIssues": 2965,
+      "openIssues": 2966,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:38.698Z"
+      "updatedAt": "2026-12-19T22:40:51.004Z"
     },
     {
       "id": "qwik",
@@ -1375,13 +1375,13 @@
       "version": "1.20.5",
       "releaseDate": "2026-12-06",
       "stars": 22083,
-      "forks": 1441,
-      "openIssues": 206,
+      "forks": 1442,
+      "openIssues": 208,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 53624,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 57366,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.425Z"
+      "updatedAt": "2026-12-19T22:40:46.308Z"
     },
     {
       "id": "react",
@@ -1397,14 +1397,14 @@
       },
       "version": "19.3.1",
       "releaseDate": "2026-10-14",
-      "stars": 251528,
-      "forks": 51918,
-      "openIssues": 1740,
+      "stars": 251535,
+      "forks": 51920,
+      "openIssues": 1737,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 298903560,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 298285188,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.562Z"
+      "updatedAt": "2026-12-19T22:40:46.557Z"
     },
     {
       "id": "react-native",
@@ -1420,14 +1420,14 @@
       },
       "version": "0.89.1",
       "releaseDate": "2026-12-15",
-      "stars": 127156,
-      "forks": 25507,
-      "openIssues": 1725,
+      "stars": 127170,
+      "forks": 25509,
+      "openIssues": 1726,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 23230792,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 23093748,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.994Z"
+      "updatedAt": "2026-12-19T22:40:52.654Z"
     },
     {
       "id": "redwood",
@@ -1448,9 +1448,9 @@
       "openIssues": 300,
       "license": "MIT",
       "lastCommit": "2026-11-07",
-      "weeklyDownloads": 33190,
+      "weeklyDownloads": 32731,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.318Z"
+      "updatedAt": "2026-12-19T22:40:47.928Z"
     },
     {
       "id": "remix",
@@ -1466,14 +1466,14 @@
       },
       "version": "2.17.5",
       "releaseDate": "2026-06-01",
-      "stars": 33498,
-      "forks": 2807,
-      "openIssues": 115,
+      "stars": 33500,
+      "forks": 2808,
+      "openIssues": 114,
       "license": "MIT",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 983790,
+      "weeklyDownloads": 987407,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.221Z"
+      "updatedAt": "2026-12-19T22:40:47.104Z"
     },
     {
       "id": "revel",
@@ -1485,14 +1485,14 @@
       "homepage": "http://revel.github.io",
       "version": "1.1.0",
       "releaseDate": "2022-04-12",
-      "stars": 13203,
+      "stars": 13204,
       "forks": 1345,
       "openIssues": 94,
       "license": "MIT",
       "lastCommit": "2023-10-28",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:39.466Z"
+      "updatedAt": "2026-12-19T22:40:51.372Z"
     },
     {
       "id": "rocket",
@@ -1508,14 +1508,14 @@
       },
       "version": "0.6.0-rc.1",
       "releaseDate": "2026-11-21",
-      "stars": 25849,
+      "stars": 25848,
       "forks": 1650,
       "openIssues": 76,
       "license": "NOASSERTION",
       "lastCommit": "2026-11-21",
-      "weeklyDownloads": 2097440,
-      "totalDownloads": 15624041,
-      "updatedAt": "2026-12-18T23:15:40.105Z"
+      "weeklyDownloads": 2092924,
+      "totalDownloads": 15639222,
+      "updatedAt": "2026-12-19T22:40:51.887Z"
     },
     {
       "id": "roda",
@@ -1535,10 +1535,10 @@
       "forks": 160,
       "openIssues": 0,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.626Z"
+      "updatedAt": "2026-12-19T22:40:49.939Z"
     },
     {
       "id": "rails",
@@ -1554,14 +1554,14 @@
       },
       "version": "8.1.4.1",
       "releaseDate": "2026-07-29",
-      "stars": 59126,
-      "forks": 22429,
-      "openIssues": 1710,
+      "stars": 59142,
+      "forks": 22430,
+      "openIssues": 1674,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.178Z"
+      "updatedAt": "2026-12-19T22:40:47.748Z"
     },
     {
       "id": "sails",
@@ -1577,14 +1577,14 @@
       },
       "version": "1.5.18",
       "releaseDate": "2026-05-27",
-      "stars": 22767,
-      "forks": 1906,
-      "openIssues": 593,
+      "stars": 22769,
+      "forks": 1907,
+      "openIssues": 599,
       "license": "MIT",
       "lastCommit": "2026-05-27",
-      "weeklyDownloads": 60238,
+      "weeklyDownloads": 58687,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.886Z"
+      "updatedAt": "2026-12-19T22:40:48.391Z"
     },
     {
       "id": "sanic",
@@ -1605,9 +1605,9 @@
       "openIssues": 180,
       "license": "MIT",
       "lastCommit": "2026-11-20",
-      "weeklyDownloads": 271847,
+      "weeklyDownloads": 271133,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.471Z"
+      "updatedAt": "2026-12-19T22:40:48.737Z"
     },
     {
       "id": "shadcn",
@@ -1623,14 +1623,14 @@
       },
       "version": "4.24.1",
       "releaseDate": "2026-12-04",
-      "stars": 130976,
-      "forks": 11116,
+      "stars": 131053,
+      "forks": 11123,
       "openIssues": 1816,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 19331798,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 19102612,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.416Z"
+      "updatedAt": "2026-12-19T22:40:53.845Z"
     },
     {
       "id": "sinatra",
@@ -1653,7 +1653,7 @@
       "lastCommit": "2026-11-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.491Z"
+      "updatedAt": "2026-12-19T22:40:48.956Z"
     },
     {
       "id": "slim",
@@ -1667,16 +1667,16 @@
         "manager": "packagist",
         "name": "slim/slim"
       },
-      "version": "3.13.2",
-      "releaseDate": "2026-12-04",
-      "stars": 12269,
+      "version": "3.13.4",
+      "releaseDate": "2026-12-19",
+      "stars": 12268,
       "forks": 1959,
       "openIssues": 2,
       "license": "MIT",
-      "lastCommit": "2026-12-16",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:36.918Z"
+      "updatedAt": "2026-12-19T22:40:49.383Z"
     },
     {
       "id": "solid",
@@ -1692,14 +1692,14 @@
       },
       "version": "2.0.5",
       "releaseDate": "2026-12-06",
-      "stars": 37128,
-      "forks": 1246,
-      "openIssues": 79,
+      "stars": 37133,
+      "forks": 1248,
+      "openIssues": 66,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 14293602,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 14202068,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.384Z"
+      "updatedAt": "2026-12-19T22:40:46.365Z"
     },
     {
       "id": "solidstart",
@@ -1720,9 +1720,9 @@
       "openIssues": 0,
       "license": "MIT",
       "lastCommit": "2026-12-08",
-      "weeklyDownloads": 4746,
+      "weeklyDownloads": 5060,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.704Z"
+      "updatedAt": "2026-12-19T22:40:47.583Z"
     },
     {
       "id": "spring-boot",
@@ -1734,14 +1734,14 @@
       "homepage": "https://spring.io/projects/spring-boot",
       "version": "4.2.1",
       "releaseDate": "2026-12-18",
-      "stars": 81993,
+      "stars": 82016,
       "forks": 41990,
-      "openIssues": 520,
+      "openIssues": 523,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-17",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:34.546Z"
+      "updatedAt": "2026-12-19T22:40:47.938Z"
     },
     {
       "id": "starlette",
@@ -1755,16 +1755,16 @@
         "manager": "pypi",
         "name": "starlette"
       },
-      "version": "1.11.1",
-      "releaseDate": "2026-12-18",
-      "stars": 12848,
-      "forks": 1498,
-      "openIssues": 33,
+      "version": "1.11.2",
+      "releaseDate": "2026-12-19",
+      "stars": 12852,
+      "forks": 1499,
+      "openIssues": 32,
       "license": "BSD-3-Clause",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 187670109,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 189510947,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.316Z"
+      "updatedAt": "2026-12-19T22:40:48.639Z"
     },
     {
       "id": "svelte",
@@ -1778,16 +1778,16 @@
         "manager": "npm",
         "name": "svelte"
       },
-      "version": "5.61.1",
-      "releaseDate": "2026-12-15",
-      "stars": 90244,
-      "forks": 5501,
-      "openIssues": 919,
+      "version": "5.62.0",
+      "releaseDate": "2026-12-19",
+      "stars": 90271,
+      "forks": 5508,
+      "openIssues": 928,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 11676350,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 11720296,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.376Z"
+      "updatedAt": "2026-12-19T22:40:46.306Z"
     },
     {
       "id": "sveltekit",
@@ -1803,14 +1803,14 @@
       },
       "version": "3.5.3",
       "releaseDate": "2026-12-14",
-      "stars": 20957,
-      "forks": 2422,
-      "openIssues": 969,
+      "stars": 20959,
+      "forks": 2425,
+      "openIssues": 970,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 5482984,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 5487651,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:33.224Z"
+      "updatedAt": "2026-12-19T22:40:47.101Z"
     },
     {
       "id": "symfony",
@@ -1826,14 +1826,14 @@
       },
       "version": "8.2.2",
       "releaseDate": "2026-12-16",
-      "stars": 31473,
-      "forks": 9999,
-      "openIssues": 403,
+      "stars": 31474,
+      "forks": 10003,
+      "openIssues": 438,
       "license": "MIT",
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.779Z"
+      "updatedAt": "2026-12-19T22:40:48.975Z"
     },
     {
       "id": "tailwind",
@@ -1849,14 +1849,14 @@
       },
       "version": "4.3.5",
       "releaseDate": "2026-11-06",
-      "stars": 99230,
+      "stars": 99208,
       "forks": 5823,
-      "openIssues": 151,
+      "openIssues": 150,
       "license": "MIT",
       "lastCommit": "2026-12-09",
-      "weeklyDownloads": 203439061,
+      "weeklyDownloads": 202429652,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.083Z"
+      "updatedAt": "2026-12-19T22:40:53.472Z"
     },
     {
       "id": "tauri",
@@ -1872,14 +1872,14 @@
       },
       "version": "2.13.0",
       "releaseDate": "2026-11-28",
-      "stars": 113835,
-      "forks": 4301,
-      "openIssues": 1512,
+      "stars": 113882,
+      "forks": 4311,
+      "openIssues": 1513,
       "license": "Apache-2.0",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 5398328,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 5409479,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:41.790Z"
+      "updatedAt": "2026-12-19T22:40:53.195Z"
     },
     {
       "id": "tide",
@@ -1900,9 +1900,9 @@
       "openIssues": 135,
       "license": "Apache-2.0",
       "lastCommit": "2024-01-05",
-      "weeklyDownloads": 236567,
-      "totalDownloads": 3802698,
-      "updatedAt": "2026-12-18T23:15:40.343Z"
+      "weeklyDownloads": 237095,
+      "totalDownloads": 3804972,
+      "updatedAt": "2026-12-19T22:40:52.080Z"
     },
     {
       "id": "tornado",
@@ -1918,14 +1918,14 @@
       },
       "version": "6.6.2",
       "releaseDate": "2026-12-02",
-      "stars": 22188,
+      "stars": 22183,
       "forks": 5643,
       "openIssues": 190,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-15",
-      "weeklyDownloads": 36493864,
+      "weeklyDownloads": 35943320,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:35.190Z"
+      "updatedAt": "2026-12-19T22:40:48.570Z"
     },
     {
       "id": "vertx",
@@ -1937,14 +1937,14 @@
       "homepage": "https://vertx.io",
       "version": "5.2.5",
       "releaseDate": null,
-      "stars": 14690,
+      "stars": 14691,
       "forks": 2140,
       "openIssues": 247,
       "license": "NOASSERTION",
       "lastCommit": "2026-12-17",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:37.936Z"
+      "updatedAt": "2026-12-19T22:40:50.113Z"
     },
     {
       "id": "vitepress",
@@ -1960,14 +1960,14 @@
       },
       "version": "1.6.4",
       "releaseDate": "2025-08-05",
-      "stars": 18595,
-      "forks": 2783,
-      "openIssues": 381,
+      "stars": 18597,
+      "forks": 2784,
+      "openIssues": 382,
       "license": "MIT",
       "lastCommit": "2026-12-07",
-      "weeklyDownloads": 2004951,
+      "weeklyDownloads": 2007359,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:40.376Z"
+      "updatedAt": "2026-12-19T22:40:52.104Z"
     },
     {
       "id": "vue",
@@ -1983,14 +1983,14 @@
       },
       "version": "3.5.48",
       "releaseDate": "2026-12-18",
-      "stars": 55254,
-      "forks": 9333,
-      "openIssues": 957,
+      "stars": 55284,
+      "forks": 9334,
+      "openIssues": 959,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
-      "weeklyDownloads": 28913973,
+      "lastCommit": "2026-12-19",
+      "weeklyDownloads": 29060009,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:32.378Z"
+      "updatedAt": "2026-12-19T22:40:46.364Z"
     },
     {
       "id": "wails",
@@ -2002,14 +2002,14 @@
       "homepage": "https://wails.io",
       "version": "3.1.0",
       "releaseDate": "2026-11-01",
-      "stars": 37380,
-      "forks": 1974,
-      "openIssues": 457,
+      "stars": 37386,
+      "forks": 1975,
+      "openIssues": 449,
       "license": "MIT",
-      "lastCommit": "2026-12-18",
+      "lastCommit": "2026-12-19",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:42.024Z"
+      "updatedAt": "2026-12-19T22:40:53.199Z"
     },
     {
       "id": "warp",
@@ -2025,14 +2025,14 @@
       },
       "version": "0.4.4",
       "releaseDate": "2026-11-13",
-      "stars": 10402,
+      "stars": 10399,
       "forks": 751,
       "openIssues": 238,
       "license": "MIT",
       "lastCommit": "2026-11-30",
-      "weeklyDownloads": 6640053,
-      "totalDownloads": 55227846,
-      "updatedAt": "2026-12-18T23:15:39.835Z"
+      "weeklyDownloads": 6649067,
+      "totalDownloads": 55288078,
+      "updatedAt": "2026-12-19T22:40:51.660Z"
     },
     {
       "id": "yew",
@@ -2048,14 +2048,14 @@
       },
       "version": "0.23.0",
       "releaseDate": "2026-03-10",
-      "stars": 32877,
+      "stars": 32878,
       "forks": 1454,
       "openIssues": 114,
       "license": "Apache-2.0",
       "lastCommit": "2026-12-18",
-      "weeklyDownloads": 496720,
-      "totalDownloads": 5407361,
-      "updatedAt": "2026-12-18T23:15:32.896Z"
+      "weeklyDownloads": 498050,
+      "totalDownloads": 5413581,
+      "updatedAt": "2026-12-19T22:40:46.832Z"
     },
     {
       "id": "yii",
@@ -2071,14 +2071,14 @@
       },
       "version": "2.0.56",
       "releaseDate": "2026-12-18",
-      "stars": 14276,
+      "stars": 14277,
       "forks": 6734,
-      "openIssues": 279,
+      "openIssues": 286,
       "license": "BSD-3-Clause",
       "lastCommit": "2026-12-18",
       "weeklyDownloads": null,
       "totalDownloads": null,
-      "updatedAt": "2026-12-18T23:15:37.157Z"
+      "updatedAt": "2026-12-19T22:40:49.564Z"
     }
   ]
 }
