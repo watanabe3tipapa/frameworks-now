@@ -4688,6 +4688,11 @@
     "id": "gin",
     "releases": [
       {
+        "version": "1.13.0",
+        "date": "2026-12-26",
+        "prerelease": false
+      },
+      {
         "version": "1.12.0",
         "date": "2026-02-28",
         "prerelease": false
@@ -5043,6 +5048,10 @@
     "id": "hono",
     "releases": [
       {
+        "version": "5.0.6",
+        "date": "2026-12-26"
+      },
+      {
         "version": "4.13.28",
         "date": "2026-12-22"
       },
@@ -5156,10 +5165,6 @@
       },
       {
         "version": "4.13.7",
-        "date": "2026-09-04"
-      },
-      {
-        "version": "4.13.6",
         "date": "2026-09-04"
       }
     ]
@@ -6883,6 +6888,10 @@
     "id": "nextjs",
     "releases": [
       {
+        "version": "16.6.0-canary.36",
+        "date": "2026-12-25"
+      },
+      {
         "version": "16.6.0-canary.35",
         "date": "2026-12-25"
       },
@@ -6996,10 +7005,6 @@
       },
       {
         "version": "16.6.0-canary.7",
-        "date": "2026-12-07"
-      },
-      {
-        "version": "16.5.1",
         "date": "2026-12-07"
       }
     ]
@@ -8193,6 +8198,10 @@
     "id": "react-native",
     "releases": [
       {
+        "version": "0.90.0-nightly-20261226-487484e8c",
+        "date": "2026-12-26"
+      },
+      {
         "version": "0.90.0-nightly-20261225-4c9d398ad",
         "date": "2026-12-25"
       },
@@ -8307,10 +8316,6 @@
       {
         "version": "0.90.0-nightly-20261123-3f00329b5",
         "date": "2026-11-23"
-      },
-      {
-        "version": "0.90.0-nightly-20261122-d6ea9fc1e",
-        "date": "2026-11-22"
       }
     ]
   },
@@ -11487,6 +11492,11 @@
     "id": "wails",
     "releases": [
       {
+        "version": "3.3.0-nightly.20261226",
+        "date": "2026-12-26",
+        "prerelease": true
+      },
+      {
         "version": "3.2.0",
         "date": "2026-12-23",
         "prerelease": false
@@ -11629,11 +11639,6 @@
       {
         "version": "3.0.0-beta.20",
         "date": "2026-09-10",
-        "prerelease": true
-      },
-      {
-        "version": "3.0.0-beta.19",
-        "date": "2026-09-09",
         "prerelease": true
       }
     ]
