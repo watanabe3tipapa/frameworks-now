@@ -3993,6 +3993,14 @@
     "id": "fastapi",
     "releases": [
       {
+        "version": "0.169.0",
+        "date": "2026-12-27"
+      },
+      {
+        "version": "0.169.1",
+        "date": "2026-12-27"
+      },
+      {
         "version": "0.168.5",
         "date": "2026-12-25"
       },
@@ -4102,14 +4110,6 @@
       },
       {
         "version": "0.156.6",
-        "date": "2026-10-21"
-      },
-      {
-        "version": "0.156.7",
-        "date": "2026-10-21"
-      },
-      {
-        "version": "0.156.8",
         "date": "2026-10-21"
       }
     ]
@@ -5173,6 +5173,11 @@
     "id": "hugo",
     "releases": [
       {
+        "version": "0.173.2",
+        "date": "2026-12-27",
+        "prerelease": false
+      },
+      {
         "version": "0.173.1",
         "date": "2026-12-24",
         "prerelease": false
@@ -5315,11 +5320,6 @@
       {
         "version": "0.159.2",
         "date": "2026-04-01",
-        "prerelease": false
-      },
-      {
-        "version": "0.159.1",
-        "date": "2026-03-26",
         "prerelease": false
       }
     ]
@@ -6888,6 +6888,10 @@
     "id": "nextjs",
     "releases": [
       {
+        "version": "16.6.0-canary.37",
+        "date": "2026-12-26"
+      },
+      {
         "version": "16.6.0-canary.36",
         "date": "2026-12-25"
       },
@@ -7001,10 +7005,6 @@
       },
       {
         "version": "16.6.0-canary.8",
-        "date": "2026-12-07"
-      },
-      {
-        "version": "16.6.0-canary.7",
         "date": "2026-12-07"
       }
     ]
@@ -8198,6 +8198,10 @@
     "id": "react-native",
     "releases": [
       {
+        "version": "0.90.0-nightly-20261227-487484e8c",
+        "date": "2026-12-27"
+      },
+      {
         "version": "0.90.0-nightly-20261226-487484e8c",
         "date": "2026-12-26"
       },
@@ -8311,10 +8315,6 @@
       },
       {
         "version": "0.89.0-rc.3",
-        "date": "2026-11-23"
-      },
-      {
-        "version": "0.90.0-nightly-20261123-3f00329b5",
         "date": "2026-11-23"
       }
     ]
@@ -8698,6 +8698,10 @@
     "id": "rocket",
     "releases": [
       {
+        "version": "0.5.5",
+        "date": "2026-12-27"
+      },
+      {
         "version": "0.6.0-rc.1",
         "date": "2026-11-21"
       },
@@ -8812,10 +8816,6 @@
       {
         "version": "0.3.13",
         "date": "2018-06-15"
-      },
-      {
-        "version": "0.3.12",
-        "date": "2018-05-31"
       }
     ]
   },
@@ -11492,6 +11492,11 @@
     "id": "wails",
     "releases": [
       {
+        "version": "3.3.0-nightly.20261227",
+        "date": "2026-12-27",
+        "prerelease": true
+      },
+      {
         "version": "3.3.0-nightly.20261226",
         "date": "2026-12-26",
         "prerelease": true
@@ -11634,11 +11639,6 @@
       {
         "version": "3.0.0-beta.21",
         "date": "2026-09-13",
-        "prerelease": true
-      },
-      {
-        "version": "3.0.0-beta.20",
-        "date": "2026-09-10",
         "prerelease": true
       }
     ]
